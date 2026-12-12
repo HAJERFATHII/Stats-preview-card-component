@@ -1,0 +1,84 @@
+html {
+    background-color: hsl(233, 47%, 7%);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+/* rem to remove color*/
+body {
+
+    display: flex;
+    color : white;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+
+    display: flex;
+    background-color: hsl(244, 37%, 16%);
+
+    width: 80%;
+    height: 60%;
+    /* min-height: 100vh; */
+    /* height: 500px; */
+    border-radius: 10px ;
+
+    justify-content: center; 
+}
+
+.card {
+    display: flex; 
+    flex-direction: row;
+    justify-content: flex-start;
+
+}
+
+
+
+
+.leftside  {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* padding: 40px; */
+}
+
+.leftside .content {
+    display: flex; 
+    flex-direction: column;
+    justify-content: space-evenly;
+     width: 70%;
+    height: 100%;
+    /* align-items: center; */
+    /* align-content: space-evenly; */
+}
+
+
+
+.leftside .content header h1 {
+    color: hsl(0, 0%, 100%);
+    font-weight: 700 ; 
+}
+.leftside  header h1 span {
+    color: hsl(277, 64%, 61%);
+}
+
+
+.leftside .content .description p {
+    color: hsla(0, 0%, 100%, 0.75) ;
+    /* margin-top: 30px;
+    margin-bottom: 50px; */
+}
+
+
+.leftside .content .stats-lst {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
