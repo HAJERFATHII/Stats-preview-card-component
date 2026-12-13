@@ -2,7 +2,6 @@
 
 ## Preview
 
-```
 <table>
 	<tr>
 		<td>
