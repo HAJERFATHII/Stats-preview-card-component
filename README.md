@@ -2,7 +2,27 @@
 
 ## Preview
 
-
+```
+<table>
+	<tr>
+		<td>
+			<img src = "preview/desktop.png" width = "100%" >
+		</td>
+		<td>
+			<img src = "" width = "100%" >
+		</td>
+	</tr>
+	
+	<tr>
+		<td>
+			Dsktop
+		</td>
+		<td>
+			Mobile
+		</td>
+	</tr>
+</table>
+```
 ## HTML Structure
 
 ```
@@ -44,7 +64,7 @@ body
 
 ## Live Demo
 
-[View Live Demo]()
+[View Live Demo](https://hajerfathii.github.io/Stats-preview-card-component/)
 
 ## Challenge
 
