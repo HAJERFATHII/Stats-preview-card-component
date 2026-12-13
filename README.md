@@ -21,7 +21,6 @@
 		</td>
 	</tr>
 </table>
-```
 ## HTML Structure
 
 ```
